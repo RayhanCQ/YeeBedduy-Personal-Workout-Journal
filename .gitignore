@@ -1,5 +1,7 @@
-node_modules/
+`node_modules/
 .expo/
 dist/
 .env
 *.log
+node_modules
+ss/
